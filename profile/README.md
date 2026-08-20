@@ -17,7 +17,7 @@
 
 ---
 
-Kyorbit is a Taekwondo UIT tournament-management platform, designed to support training sessions and competitions. It pairs an admin CRM for organizing events, athletes, divisions, and brackets with an arena client for live on-floor scoring.
+Kyorbit is a Taekwondo tournament-management platform, designed to support training sessions and competitions. It pairs an admin CRM for organizing events, athletes, divisions, and brackets with an arena client for live on-floor scoring.
 
 ## What Kyorbit supports
 
