@@ -1,19 +1,23 @@
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://shieldcn.dev/header/dots.svg?title=Kyorbit&amp;subtitle=Ultimate+Taekwondo+tournament+Operations+hub&amp;logo=https%3A%2F%2Fres.cloudinary.com%2Fchef0111%2Fimage%2Fupload%2Fkyorbit-dark.png&amp;mode=dark&amp;font=geist-mono"
-    />
-    <img
-      alt="Kyorbit Organization"
-      src="https://shieldcn.dev/header/dots.svg?title=Kyorbit&amp;subtitle=Ultimate+Taekwondo+tournament+Operations+hub&amp;logo=https%3A%2F%2Fres.cloudinary.com%2Fchef0111%2Fimage%2Fupload%2Fkyorbit-light.png&amp;mode=light&amp;font=geist-mono"
-    />
-  </picture>
+  <a href="https://kyorbit.vercel.app">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://shieldcn.dev/header/dots.svg?title=Kyorbit&amp;subtitle=Ultimate+Taekwondo+tournament+Operations+hub&amp;logo=https%3A%2F%2Fres.cloudinary.com%2Fchef0111%2Fimage%2Fupload%2Fkyorbit-dark.png&amp;mode=dark&amp;font=geist-mono"
+      />
+      <img
+        alt="Kyorbit Organization"
+        src="https://shieldcn.dev/header/dots.svg?title=Kyorbit&amp;subtitle=Ultimate+Taekwondo+tournament+Operations+hub&amp;logo=https%3A%2F%2Fres.cloudinary.com%2Fchef0111%2Fimage%2Fupload%2Fkyorbit-light.png&amp;mode=light&amp;font=geist-mono"
+      />
+    </picture>
+  </a>
 </p>
 
-<div align="center">
-  <a href="https://kyorbit.vercel.app">Get started</a>
-</div>
+<p align="center">
+  <a href="https://www.facebook.com/uittaekwondo" target="_blank">
+    <img alt="Facebook follow" src="https://shieldcn.dev/badge/@uittaekwondo.svg?size=xs&amp;font=geist&amp;logo=facebook&amp;label=follow&amp;color=0866FF&amp;labelColor=0866FF" />
+  </a>
+</p>
 
 ---
 
