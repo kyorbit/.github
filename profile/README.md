@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://www.facebook.com/uittaekwondo" target="_blank">
-    <img alt="Facebook follow" src="https://shieldcn.dev/badge/@uittaekwondo.svg?size=xs&amp;font=geist&amp;logo=facebook&amp;label=follow&amp;color=0866FF&amp;labelColor=0866FF" />
+    <img alt="Facebook follow" src="https://shieldcn.dev/badge/@uittaekwondo.svg?font=geist&logo=facebook&label=follow&color=0866FF&labelColor=0866FF" />
   </a>
 </p>
 
