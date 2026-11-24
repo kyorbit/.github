@@ -3,12 +3,12 @@
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://shieldcn.dev/header/dots.svg?title=Kyorbit&amp;subtitle=Ultimate+Taekwondo+tournament+Operations+hub&amp;logo=https%3A%2F%2Fres.cloudinary.com%2Fchef0111%2Fimage%2Fupload%2Fkyorbit-dark.png&amp;mode=dark&amp;font=geist-mono"
+        srcset="https://shieldcn.dev/header/dots.svg?title=Kyorbit&amp;subtitle=Ultimate+Taekwondo+Tournament+Operations+Hub&amp;logo=https%3A%2F%2Fres.cloudinary.com%2Fchef0111%2Fimage%2Fupload%2Fkyorbit-dark.png&amp;mode=dark&amp;font=geist-mono"
       />
       <img
         alt="Kyorbit Organization"
         width="100%"
-        src="https://shieldcn.dev/header/dots.svg?title=Kyorbit&amp;subtitle=Ultimate+Taekwondo+tournament+Operations+hub&amp;logo=https%3A%2F%2Fres.cloudinary.com%2Fchef0111%2Fimage%2Fupload%2Fkyorbit-light.png&amp;mode=light&amp;font=geist-mono"
+        src="https://shieldcn.dev/header/dots.svg?title=Kyorbit&amp;subtitle=Ultimate+Taekwondo+Tournament+Operations+Hub&amp;logo=https%3A%2F%2Fres.cloudinary.com%2Fchef0111%2Fimage%2Fupload%2Fkyorbit-light.png&amp;mode=light&amp;font=geist-mono"
       />
     </picture>
   </a>
